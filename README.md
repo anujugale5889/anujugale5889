@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" alt="iamanujugale_ — black and cyan developer banner" width="100%">
+<img src="profile-banner.png" alt="iamanujugale_ — black and cyan developer banner" width="100%">
 
 <br>
 
