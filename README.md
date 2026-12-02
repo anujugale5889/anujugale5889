@@ -1,152 +1,190 @@
-<div align="center">
+ <div align="center">
 
-<img src="profile-banner.png" alt="iamanujugale_ — black and cyan developer banner" width="100%">
+# ANUJ UGALE
+
+### AI & DATA SCIENCE STUDENT | DEVELOPER
+
+*Building ideas. Exploring technology. Learning by doing.*
+
+<img src="profile-banner.png" width="100%" alt="Anuj Ugale Developer Banner">
 
 <br>
 
-**SY CSE (AI & DS) · MIT-WPU, Pune**
-
 <a href="https://github.com/anujugale5889">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://www.linkedin.com/in/aanujugale56">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
-
-*I build, experiment, and learn by turning ideas into working software.*
 
 </div>
 
 ---
 
-## `01` &nbsp; ABOUT
-
-I'm Anuj, a Computer Science student specializing in Artificial Intelligence and Data Science.
-
-I'm interested in the space where **AI, software engineering, and product development** meet. I enjoy exploring new tools, understanding how systems work, and building applications that solve practical problems.
-
-- Exploring **Generative AI** and **Agentic AI**
-- Interested in **AI-powered applications** and **frontend development**
-- Learning through hands-on projects and experimentation
-- Focused on strengthening my programming and engineering fundamentals
-
-## `02` &nbsp; CURRENT FOCUS
-
-<table>
-  <tr>
-    <td width="50%">
-      <strong>GENERATIVE AI</strong><br>
-      LLMs, AI-powered applications, and practical use cases.
-    </td>
-    <td width="50%">
-      <strong>AGENTIC AI</strong><br>
-      AI agents, tool calling, and multi-step workflows.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>SOFTWARE DEVELOPMENT</strong><br>
-      Programming fundamentals and application development.
-    </td>
-    <td width="50%">
-      <strong>FRONTEND ENGINEERING</strong><br>
-      Modern web interfaces and user experience.
-    </td>
-  </tr>
-</table>
-
-## `03` &nbsp; TECHNOLOGIES
-
 <div align="center">
 
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=python,c,js,html,css&theme=dark" alt="Python, C, JavaScript, HTML, CSS">
-
-<br><br>
-
-**FRAMEWORKS & DATABASES**
-
-<img src="https://skillicons.dev/icons?i=react,fastapi,postgres,mysql&theme=dark" alt="React, FastAPI, PostgreSQL, MySQL">
-
-<br><br>
-
-**DEVELOPMENT TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code, Figma">
-
-<br><br>
-
-**AI DEVELOPMENT TOOLS**
-
-<img src="https://img.shields.io/badge/GitHub_Copilot-171717?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
-<img src="https://img.shields.io/badge/Claude_Code-171717?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code">
-<img src="https://img.shields.io/badge/Google_Antigravity-171717?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity">
+## 01 — ABOUT ME
 
 </div>
 
-## `04` &nbsp; SELECTED PROJECTS
+<div align="center">
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 / RetiPath-AI</h3>
-      <strong>AI-assisted retinal screening & triage</strong><br><br>
-      A healthcare-focused project concept exploring AI-assisted retinal screening workflows for rural Primary Health Centres.
-      <br><br>
-      <strong>Recognition:</strong> Smart India Hackathon 2026 — Top 100 team.
-      <br><br>
-      <sub>AI · Healthcare · Research & Development</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 / Buy-or-Wait Financial Agent</h3>
-      <strong>AI-assisted financial decision support</strong><br><br>
-      An AI-based project exploring how intelligent agents can support users while evaluating financial decisions.
-      <br><br>
-      <sub>Artificial Intelligence · Agentic AI · Financial Technology</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 / NeuraFace Studio</h3>
-      <strong>Face enrollment & identification</strong><br><br>
-      An application exploring computer-vision-based face enrollment and identification workflows.
-      <br><br>
-      <sub>Computer Vision · Application Development</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 / OhMyPoly</h3>
-      <strong>Student attendance analysis</strong><br><br>
-      A student-focused application designed to make attendance information easier to understand through analysis.
-      <br><br>
-      <sub>Data Analysis · Application Development</sub>
-    </td>
-  </tr>
-</table>
+I'm Anuj Ugale, a Computer Science student specializing in Artificial Intelligence and Data Science at MIT-WPU, Pune.
 
-<p align="center"><em>Projects are at different stages of development. More project repositories and documentation will be available soon.</em></p>
+Interested in the intersection of **AI, software engineering and product development**.
 
-## `05` &nbsp; RECOGNITION
+Exploring new technologies, building practical applications and continuously improving my engineering fundamentals.
 
-- **Smart India Hackathon 2026** — Top 100 team with **RetiPath-AI**.
+</div>
 
-## `06` &nbsp; FIND ME
+---
 
 <div align="center">
 
+## 02 — CURRENT INTERESTS
+
+| GENERATIVE AI | AGENTIC AI |
+|:---:|:---:|
+| LLMs and AI applications | AI agents and tool calling |
+| SOFTWARE DEVELOPMENT | FRONTEND DEVELOPMENT |
+| Programming fundamentals | Web interfaces and UX |
+
+</div>
+
+---
+
+<div align="center">
+
+## 03 — TECH STACK
+
+### PROGRAMMING LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=python,c&theme=dark" alt="Python and C">
+
+### WEB TECHNOLOGIES
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript">
+
+### TOOLS & PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git GitHub VS Code Figma">
+
+### AI DEVELOPMENT TOOLS
+
+<img src="https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white">
+<img src="https://img.shields.io/badge/Claude-181717?style=for-the-badge&logo=claude&logoColor=D97757">
+<img src="https://img.shields.io/badge/Google_Antigravity-181717?style=for-the-badge&logo=google&logoColor=white">
+
+</div>
+
+---
+
+<div align="center">
+
+## 04 — FEATURED PROJECTS
+
+</div>
+
+<table align="center">
+<tr>
+<td width="50%" align="center">
+
+### RETIPATH AI
+
+**AI-ASSISTED RETINAL SCREENING**
+
+Healthcare-focused AI project exploring retinal image analysis and triage workflows.
+
+**SIH 2026 — TOP 100 TEAM**
+
+<a href="https://retipath-ai.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_PROJECT-00C8D7?style=for-the-badge&logo=vercel&logoColor=black">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### BUY OR WAIT
+
+**AI-ASSISTED FINANCIAL DECISIONS**
+
+Exploring intelligent agents for financial decision support.
+
+<a href="https://github.com/anujugale5889/buy-or-wait-financial-agent">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### NEURAFACE STUDIO
+
+**FACE ENROLLMENT & IDENTIFICATION**
+
+Exploring computer vision and face identification workflows.
+
+</td>
+<td width="50%" align="center">
+
+### OHMYPOLY
+
+**STUDENT ATTENDANCE ANALYSIS**
+
+A student-focused attendance analysis application.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 05 — ACHIEVEMENTS
+
+**SMART INDIA HACKATHON 2026**
+
+Top 100 Team — Team Oscillon
+
+**SMART INDIA HACKATHON 2025**
+
+Volunteer / Liaison — MIT-WPU
+
+</div>
+
+---
+
+<div align="center">
+
+## 06 — GITHUB STATISTICS
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=anujugale5889&show_icons=true&hide_border=true&bg_color=050608&title_color=00D9F5&icon_color=00D9F5&text_color=E6EDF3" alt="GitHub Stats">
+
+<br>
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anujugale5889&layout=compact&hide_border=true&bg_color=050608&title_color=00D9F5&text_color=E6EDF3" alt="Top Languages">
+
+</div>
+
+---
+
+<div align="center">
+
+## 07 — CONNECT WITH ME
+
 <a href="https://github.com/anujugale5889">
-  <img src="https://img.shields.io/badge/GitHub-anujugale5889-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://www.linkedin.com/in/aanujugale56">
-  <img src="https://img.shields.io/badge/LinkedIn-Anuj%20Ugale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
 <br><br>
 
-<strong>BUILD. EXPERIMENT. IMPROVE.</strong>
+### BUILD. EXPERIMENT. IMPROVE.
 
-<br>
-
-<sub>More project repositories will be available soon.</sub>
+<sub>Always learning. Always building.</sub>
 
 </div>
