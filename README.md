@@ -1,201 +1,87 @@
-
 <div align="center">
 
-# iamanujugale_
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070F21,50:12376B,100:2779D7&height=230&section=header&text=iamanujugale_&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Developer%20%7C%20Product%20Builder&descSize=17&descAlignY=60" alt="iamanujugale_"/>
 
-### COMPUTER SCIENCE STUDENT · AI & DATA SCIENCE
+### Building with AI. Designing with purpose.
 
-*Building with AI. Designing with purpose.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1100&color=60A5FA&center=true&vCenter=true&width=680&lines=From+ideas+to+working+products.;Agentic+AI+%7C+Computer+Vision+%7C+Web;Always+learning.+Always+building." alt="Animated introduction"/>
 
-<br>
-
-<a href="https://github.com/anujugale5889">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-<a href="https://www.linkedin.com/in/aanujugale56">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aanujugale56)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel)](https://github.com/anujugale5889/ANUJ-PORTFOLIO)
+![Profile views](https://komarev.com/ghpvc/?username=anujugale5889&color=2563eb&style=flat-square)
 
 </div>
 
 ---
 
-<h2 align="center">ABOUT ME</h2>
+## About me
 
-<p align="center">
-  Hey! I'm <strong>Anuj Ugale</strong>, a Computer Science student specializing in
-  <strong>Artificial Intelligence and Data Science</strong> at MIT-WPU, Pune.
-</p>
+I'm **Anuj Ugale**, a second-year AI & Data Science student at MIT-WPU, Pune. I enjoy building at the intersection of artificial intelligence, software engineering and thoughtful product design. I learn by experimenting, building usable products and improving them.
 
-<p align="center">
-  I'm interested in the intersection of Artificial Intelligence, software engineering
-  and product development.
-</p>
+## Areas of focus
 
-<p align="center">
-  I enjoy exploring new technologies, experimenting with ideas and building
-  practical applications while continuously strengthening my development skills.
-</p>
+| AI & intelligent systems | Software & product development |
+| --- | --- |
+| Agentic AI, LLM workflows, computer vision, explainable AI | Full-stack applications, API integrations, responsive interfaces, UI/UX |
 
----
+## Featured work
 
-<h2 align="center">AREAS OF INTEREST</h2>
+| Project | What it does | Links |
+| --- | --- | --- |
+| **RetiPath-AI** | Explainable retinal screening prototype · SIH 2026 institute Top 100 | [Live](https://retipath-ai.vercel.app/) |
+| **Eventrix** | Multi-agent event planning and risk simulation | [Live](https://eventrix-eta.vercel.app/) · [Repo](https://github.com/anujugale5889/Eventrix) |
+| **Stock Sense** | Financial decision-support experiment | [Repo](https://github.com/anujugale5889/Stock-Sense) |
+| **NeuraFace Studio** | Computer vision-based face verification and identification | [Repo](https://github.com/anujugale5889/NeuraFaceStudio_ANUJ_FINAL) |
+| **Buy or Wait** | AI-assisted financial decision-support prototype | [Repo](https://github.com/anujugale5889/buy-or-wait-financial-agent) |
+| **OhMyPoly** | Student attendance planning and analysis | — |
+| **Portfolio** | Interactive personal developer portfolio | [Repo](https://github.com/anujugale5889/ANUJ-PORTFOLIO) |
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <h3>Artificial Intelligence</h3>
-      Generative AI, LLMs and AI-powered applications.
-    </td>
-    <td width="50%" align="center">
-      <h3>Agentic AI</h3>
-      Intelligent agents, tool calling and automation.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <h3>Software Development</h3>
-      Programming fundamentals and application development.
-    </td>
-    <td width="50%" align="center">
-      <h3>Frontend Development</h3>
-      Modern web interfaces and user experience.
-    </td>
-  </tr>
-</table>
+## Technologies & tools
 
----
+**Languages & frontend**
 
-<h2 align="center">TECHNOLOGIES & TOOLS</h2>
+<img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css,react,nextjs,tailwind&theme=dark" alt="Languages and frontend tools"/>
 
-<div align="center">
+**Backend, databases & development**
 
-### PROGRAMMING LANGUAGES
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,mongodb,docker,git,github,vscode,vercel,figma&theme=dark" alt="Backend and developer tools"/>
 
-<img src="https://skillicons.dev/icons?i=python,c&theme=dark" alt="Python and C">
+**AI & development workflows**
 
-### WEB TECHNOLOGIES
+![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-17376B?style=for-the-badge)
+![Copilot](https://img.shields.io/badge/GitHub_Copilot-0D1117?style=for-the-badge&logo=githubcopilot)
+![Claude](https://img.shields.io/badge/Claude-0D1117?style=for-the-badge)
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS and JavaScript">
+*Tools I've worked with or explored.*
 
-### DEVELOPMENT TOOLS
+## My journey
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code and Figma">
+```mermaid
+timeline
+    2025 : Smart India Hackathon volunteer and liaison officer
+    2026 : Led Team Oscillon at SIH institute rounds
+         : Built RetiPath-AI and NeuraFace Studio
+         : Shipped Eventrix and Stock Sense
+```
 
-### AI DEVELOPMENT TOOLS
-
-<img src="https://img.shields.io/badge/GitHub_Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
-<img src="https://img.shields.io/badge/Claude-181717?style=flat-square&logo=claude&logoColor=D97757" alt="Claude">
-<img src="https://img.shields.io/badge/Google_Antigravity-181717?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity">
-
-</div>
-
----
-
-<h2 align="center">FEATURED PROJECTS</h2>
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>01. RETIPATH-AI</h3>
-      <strong>AI-ASSISTED RETINAL SCREENING</strong>
-      <br><br>
-      Exploring AI-assisted retinal image analysis and healthcare triage workflows, with a focus on rural healthcare accessibility.
-      <br><br>
-      <strong>SIH 2026 — TOP 100 TEAM</strong>
-      <br><br>
-      <a href="https://retipath-ai.vercel.app/">
-        <img src="https://img.shields.io/badge/LIVE_PROJECT-00B8D9?style=for-the-badge&logo=vercel&logoColor=white" alt="RetiPath live project">
-      </a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>02. BUY OR WAIT</h3>
-      <strong>AI-ASSISTED FINANCIAL DECISIONS</strong>
-      <br><br>
-      Exploring intelligent agents and AI-assisted financial decision-support experiences.
-      <br><br>
-      <strong>Agentic AI · FinTech</strong>
-      <br><br>
-      <a href="https://github.com/anujugale5889/buy-or-wait-financial-agent">
-        <img src="https://img.shields.io/badge/REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Buy or Wait repository">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>03. NEURAFACE STUDIO</h3>
-      <strong>FACE ENROLLMENT & IDENTIFICATION</strong>
-      <br><br>
-      Exploring computer-vision-based face enrollment and identification workflows.
-      <br><br>
-      <strong>Computer Vision · AI</strong>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>04. OHMYPOLY</h3>
-      <strong>STUDENT ATTENDANCE ANALYSIS</strong>
-      <br><br>
-      A student-focused application exploring attendance tracking and analysis.
-      <br><br>
-      <strong>Data Analysis · Applications</strong>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <sub>Projects are at different stages of development.</sub>
-</p>
-
----
-
-<h2 align="center">ACHIEVEMENTS</h2>
+## GitHub activity
 
 <div align="center">
 
-**SMART INDIA HACKATHON 2026**
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anujugale5889&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=E6EDF3" alt="GitHub stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anujugale5889&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E6EDF3" alt="Languages"/>
 
-Top 100 Team · Team Oscillon · RetiPath-AI
+<img width="75%" src="https://streak-stats.demolab.com?user=anujugale5889&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
 
-<br>
-
-**SMART INDIA HACKATHON 2025**
-
-Volunteer / Liaison · MIT-WPU
-
-</div>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=anujugale5889&bg_color=0D1117&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph"/>
 
 ---
 
-<h2 align="center">GITHUB STATISTICS</h2>
+**iamanujugale_ · Build. Explore. Improve.**
 
-<div align="center">
+[LinkedIn](https://www.linkedin.com/in/aanujugale56) · [Repositories](https://github.com/anujugale5889?tab=repositories)
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anujugale5889&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9F5&icon_color=00D9F5&text_color=E6EDF3" alt="GitHub statistics">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anujugale5889&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9F5&text_color=E6EDF3" alt="Most used languages">
-
-<br><br>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=anujugale5889&bg_color=0D1117&color=00D9F5&line=00D9F5&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity">
-
-</div>
-
----
-
-<h2 align="center">CONNECT WITH ME</h2>
-
-<div align="center">
-
-<a href="https://github.com/anujugale5889">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-<a href="https://www.linkedin.com/in/aanujugale56">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<br><br>
-
-### BUILD. EXPLORE. ASCEND.
-
-<sub>Always learning. Always building.</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070F21,50:12376B,100:2779D7&height=95&section=footer" alt="Blue footer"/>
 
 </div>
