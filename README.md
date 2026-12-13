@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/identity-banner.svg" width="100%" alt="iamanujugale_ — The Build Log"/></p>
+<p align="center"><img src="./assets/identity-banner.svg" width="100%" alt="iamanujugale_"/></p>
 
 <p align="center"><a href="https://www.linkedin.com/in/aanujugale56">LINKEDIN</a> &nbsp; · &nbsp; <a href="https://github.com/anujugale5889/ANUJ-PORTFOLIO">PORTFOLIO SOURCE</a> &nbsp; · &nbsp; <a href="https://github.com/anujugale5889?tab=repositories">ALL BUILDS</a></p>
 
@@ -17,13 +17,20 @@ I'm **Anuj Ugale**, an AI & Data Science student at MIT-WPU. I enjoy taking an i
 
 Other experiments: [Buy or Wait](https://github.com/anujugale5889/buy-or-wait-financial-agent) · OhMyPoly · [Personal portfolio](https://github.com/anujugale5889/ANUJ-PORTFOLIO).
 
-### Inside my toolbox
+## Technical Skills
 
-| Build | Think | Ship |
-| :--- | :--- | :--- |
-| Python, C, TypeScript | OpenCV, LLMs, AI agents | Git, Docker, Vercel |
-| React, Next.js, Tailwind | Data analysis, experimentation | PostgreSQL, MongoDB |
-| JavaScript, HTML, CSS | Product thinking, Figma | Node.js, VS Code |
+<h4 align="center">Programming Languages</h4>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,c,js,ts&amp;theme=dark" alt="Python, C, JavaScript, TypeScript"/></p>
+
+<h4 align="center">AI &amp; Data Science</h4>
+<p align="center"><img src="https://skillicons.dev/icons?i=opencv,r&amp;theme=dark" alt="OpenCV, R"/></p>
+<p align="center">NumPy · LLMs · AI Agents · Statistical Modelling</p>
+
+<h4 align="center">Web Development &amp; Databases</h4>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,nodejs,mysql,postgres,mongodb&amp;theme=dark" alt="Web development and databases"/></p>
+
+<h4 align="center">Development &amp; Design Tools</h4>
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma,vercel&amp;theme=dark" alt="Git, GitHub, Docker, VS Code, Figma, Vercel"/></p>
 
 ### Checkpoints
 
