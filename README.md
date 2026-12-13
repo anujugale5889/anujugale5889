@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/identity-banner.svg" width="100%" alt="iamanujugale_"/></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/aanujugale56">LINKEDIN</a> &nbsp; · &nbsp; <a href="https://github.com/anujugale5889/ANUJ-PORTFOLIO">PORTFOLIO SOURCE</a> &nbsp; · &nbsp; <a href="https://github.com/anujugale5889?tab=repositories">ALL BUILDS</a></p>
+<p align="center"><a href="https://github.com/anujugale5889/ANUJ-PORTFOLIO"><img src="./assets/nav-portfolio.svg" width="150" alt="Portfolio"/></a> &nbsp; <a href="https://www.linkedin.com/in/aanujugale56"><img src="./assets/nav-linkedin.svg" width="150" alt="LinkedIn"/></a> &nbsp; <a href="https://github.com/anujugale5889?tab=repositories"><img src="./assets/nav-builds.svg" width="150" alt="Other Builds"/></a></p>
 
 ---
 
