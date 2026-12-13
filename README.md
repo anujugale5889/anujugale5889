@@ -1,11 +1,11 @@
 
 <div align="center">
 
-# ANUJ UGALE
+# iamanujugale_
 
 ### COMPUTER SCIENCE STUDENT · AI & DATA SCIENCE
 
-*Exploring AI • Building Software • Creating Impact*
+*Building with AI. Designing with purpose.*
 
 <br>
 
