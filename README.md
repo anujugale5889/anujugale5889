@@ -1,87 +1,77 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070F21,50:12376B,100:2779D7&height=230&section=header&text=iamanujugale_&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Developer%20%7C%20Product%20Builder&descSize=17&descAlignY=60" alt="iamanujugale_"/>
+# iamanujugale_
 
-### Building with AI. Designing with purpose.
+`AI & DATA SCIENCE / SOFTWARE / PRODUCT DESIGN`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1100&color=60A5FA&center=true&vCenter=true&width=680&lines=From+ideas+to+working+products.;Agentic+AI+%7C+Computer+Vision+%7C+Web;Always+learning.+Always+building." alt="Animated introduction"/>
+**Curiosity into code. Code into products.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aanujugale56)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel)](https://github.com/anujugale5889/ANUJ-PORTFOLIO)
-![Profile views](https://komarev.com/ghpvc/?username=anujugale5889&color=2563eb&style=flat-square)
+[LinkedIn](https://www.linkedin.com/in/aanujugale56) · [Portfolio source](https://github.com/anujugale5889/ANUJ-PORTFOLIO) · [Repositories](https://github.com/anujugale5889?tab=repositories)
 
 </div>
 
 ---
 
-## About me
+## 01 / The builder
 
-I'm **Anuj Ugale**, a second-year AI & Data Science student at MIT-WPU, Pune. I enjoy building at the intersection of artificial intelligence, software engineering and thoughtful product design. I learn by experimenting, building usable products and improving them.
+I'm Anuj Ugale, an AI & Data Science student at MIT-WPU, Pune. I enjoy figuring out how intelligent systems work and turning that understanding into useful, thoughtfully designed software.
 
-## Areas of focus
+My interests range from computer vision and agentic workflows to full-stack development and interface design. I build prototypes, test ideas, and iterate as I learn.
 
-| AI & intelligent systems | Software & product development |
-| --- | --- |
-| Agentic AI, LLM workflows, computer vision, explainable AI | Full-stack applications, API integrations, responsive interfaces, UI/UX |
+## 02 / Project index
 
-## Featured work
+| Project | Focus | Explore |
+| :--- | :--- | :--- |
+| **Eventrix** | Multi-agent event planning and risk simulation | [Live](https://eventrix-eta.vercel.app/) · [Code](https://github.com/anujugale5889/Eventrix) |
+| **RetiPath-AI** | Explainable retinal screening prototype | [Demo](https://retipath-ai.vercel.app/) |
+| **NeuraFace Studio** | Face verification and identification | [Code](https://github.com/anujugale5889/NeuraFaceStudio_ANUJ_FINAL) |
+| **Stock Sense** | Financial decision-support experiment | [Code](https://github.com/anujugale5889/Stock-Sense) |
+| **Buy or Wait** | AI-assisted decision-support workflows | [Code](https://github.com/anujugale5889/buy-or-wait-financial-agent) |
+| **OhMyPoly** | Student attendance planning | — |
+| **Portfolio** | Interactive web design and personal projects | [Code](https://github.com/anujugale5889/ANUJ-PORTFOLIO) |
 
-| Project | What it does | Links |
-| --- | --- | --- |
-| **RetiPath-AI** | Explainable retinal screening prototype · SIH 2026 institute Top 100 | [Live](https://retipath-ai.vercel.app/) |
-| **Eventrix** | Multi-agent event planning and risk simulation | [Live](https://eventrix-eta.vercel.app/) · [Repo](https://github.com/anujugale5889/Eventrix) |
-| **Stock Sense** | Financial decision-support experiment | [Repo](https://github.com/anujugale5889/Stock-Sense) |
-| **NeuraFace Studio** | Computer vision-based face verification and identification | [Repo](https://github.com/anujugale5889/NeuraFaceStudio_ANUJ_FINAL) |
-| **Buy or Wait** | AI-assisted financial decision-support prototype | [Repo](https://github.com/anujugale5889/buy-or-wait-financial-agent) |
-| **OhMyPoly** | Student attendance planning and analysis | — |
-| **Portfolio** | Interactive personal developer portfolio | [Repo](https://github.com/anujugale5889/ANUJ-PORTFOLIO) |
+*Projects include experiments, prototypes and works in progress.*
 
-## Technologies & tools
+## 03 / Toolkit
 
-**Languages & frontend**
-
-<img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css,react,nextjs,tailwind&theme=dark" alt="Languages and frontend tools"/>
-
-**Backend, databases & development**
-
-<img src="https://skillicons.dev/icons?i=nodejs,postgres,mongodb,docker,git,github,vscode,vercel,figma&theme=dark" alt="Backend and developer tools"/>
-
-**AI & development workflows**
-
-![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-17376B?style=for-the-badge)
-![Copilot](https://img.shields.io/badge/GitHub_Copilot-0D1117?style=for-the-badge&logo=githubcopilot)
-![Claude](https://img.shields.io/badge/Claude-0D1117?style=for-the-badge)
-
-*Tools I've worked with or explored.*
-
-## My journey
-
-```mermaid
-timeline
-    2025 : Smart India Hackathon volunteer and liaison officer
-    2026 : Led Team Oscillon at SIH institute rounds
-         : Built RetiPath-AI and NeuraFace Studio
-         : Shipped Eventrix and Stock Sense
-```
-
-## GitHub activity
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | Python · C · JavaScript · TypeScript |
+| Interfaces | React · Next.js · Tailwind CSS · HTML · CSS |
+| Data & backend | Node.js · PostgreSQL · MongoDB |
+| AI | OpenCV · LLM integrations · Agentic workflows |
+| Development | Git · Docker · VS Code · Vercel · Figma |
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anujugale5889&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=E6EDF3" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anujugale5889&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E6EDF3" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,tailwind,postgres,mongodb,docker,git,vercel&theme=dark&perline=10" alt="Selected development tools"/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=anujugale5889&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
+</div>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=anujugale5889&bg_color=0D1117&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph"/>
+## 04 / Milestones
+
+**2026 — Building and experimenting**
+
+- Led Team Oscillon at Smart India Hackathon institute rounds; shortlisted in the Top 100 with RetiPath-AI.
+- Built Eventrix and Stock Sense through rapid product experiments.
+- Contributed to student-led technical events at MIT-WPU.
+
+**2025 — Getting started**
+
+- Volunteered as a liaison officer at Smart India Hackathon, MIT-WPU.
+
+## 05 / Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anujugale5889&bg_color=0D1117&color=93C5FD&line=3B82F6&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity"/>
+
+</div>
 
 ---
 
-**iamanujugale_ · Build. Explore. Improve.**
+<div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/aanujugale56) · [Repositories](https://github.com/anujugale5889?tab=repositories)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070F21,50:12376B,100:2779D7&height=95&section=footer" alt="Blue footer"/>
+`iamanujugale_ / ALWAYS A WORK IN PROGRESS`
 
 </div>
