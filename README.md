@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/identity-banner.svg" width="100%" alt="iamanujugale_"/></p>
 
-<p align="center"><a href="https://github.com/anujugale5889/ANUJ-PORTFOLIO"><img src="./assets/au-monogram-v3.svg" width="56" height="56" alt="Portfolio"/></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/aanujugale56"><img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" width="56" height="56" alt="LinkedIn"/></a> &nbsp;&nbsp; <a href="https://github.com/anujugale5889?tab=repositories"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="56" height="56" alt="Other Builds"/></a></p>
+<p align="center"><a href="https://github.com/anujugale5889/ANUJ-PORTFOLIO"><img src="./assets/portfolio-a-v4.svg" width="56" height="56" alt="Portfolio"/></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/aanujugale56"><img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" width="56" height="56" alt="LinkedIn"/></a> &nbsp;&nbsp; <a href="https://github.com/anujugale5889?tab=repositories"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="56" height="56" alt="Other Builds"/></a></p>
 <p align="center"><a href="https://github.com/anujugale5889/ANUJ-PORTFOLIO">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/aanujugale56">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/anujugale5889?tab=repositories">Other Builds</a></p>
 
 ---
