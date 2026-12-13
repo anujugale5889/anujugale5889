@@ -8,14 +8,20 @@
 
 I'm **Anuj Ugale**, an AI & Data Science student at MIT-WPU. I enjoy taking an idea from a messy first sketch to a working application. My playground is intelligent software, computer vision and digital product design.
 
-### From the lab
+## Featured Projects
 
 <table>
-<tr><td width="50%" valign="top"><h3>01 — Eventrix</h3><p>What if event planners could test a plan before executing it?</p><p>Multi-agent planning and risk simulation.</p><a href="https://eventrix-eta.vercel.app/">Launch demo</a> · <a href="https://github.com/anujugale5889/Eventrix">Source</a></td><td width="50%" valign="top"><h3>02 — RetiPath-AI</h3><p>What if retinal screening could be more accessible?</p><p>Explainable, offline-first healthcare AI prototype.</p><a href="https://retipath-ai.vercel.app/">Explore prototype</a></td></tr>
-<tr><td width="50%" valign="top"><h3>03 — NeuraFace Studio</h3><p>Exploring how computers recognize and verify faces.</p><a href="https://github.com/anujugale5889/NeuraFaceStudio_ANUJ_FINAL">Source</a></td><td width="50%" valign="top"><h3>04 — Stock Sense</h3><p>Experimenting with financial decision-support interfaces.</p><a href="https://github.com/anujugale5889/Stock-Sense">Source</a></td></tr>
+<tr><td width="50%" align="center" valign="top"><br/><img src="./assets/project-calendar.svg" width="48" alt=""/><h3>Eventrix</h3><p>Multi-agent event planning and risk simulation.</p><p><code>Next.js · AI Agents</code></p><p><a href="https://eventrix-eta.vercel.app/">Live Demo</a> · <a href="https://github.com/anujugale5889/Eventrix">Source Code</a></p></td><td width="50%" align="center" valign="top"><br/><img src="./assets/project-eye.svg" width="48" alt=""/><h3>RetiPath-AI</h3><p>Explainable retinal screening prototype.</p><p><code>AI · Computer Vision</code></p><p><a href="https://retipath-ai.vercel.app/">Live Demo</a></p></td></tr>
+<tr><td width="50%" align="center" valign="top"><br/><img src="./assets/project-face.svg" width="48" alt=""/><h3>NeuraFace Studio</h3><p>Face recognition and verification.</p><p><code>Python · OpenCV</code></p><p><a href="https://github.com/anujugale5889/NeuraFaceStudio_ANUJ_FINAL">Source Code</a></p></td><td width="50%" align="center" valign="top"><br/><img src="./assets/project-chart.svg" width="48" alt=""/><h3>StockSense</h3><p>Financial decision-support experiment.</p><p><code>AI · Analytics</code></p><p><a href="https://github.com/anujugale5889/Stock-Sense">Source Code</a></p></td></tr>
+<tr><td width="50%" align="center" valign="top"><br/><img src="./assets/project-decision.svg" width="48" alt=""/><h3>Buy or Wait</h3><p>AI-powered decision-support prototype.</p><p><code>AI Agents</code></p><p><a href="https://github.com/anujugale5889/buy-or-wait-financial-agent">Source Code</a></p></td><td width="50%" align="center" valign="top"><br/><img src="./assets/project-code.svg" width="48" alt=""/><h3>Personal Portfolio</h3><p>Personal developer portfolio and project showcase.</p><p><code>Web · Product Design</code></p><p><a href="https://github.com/anujugale5889/ANUJ-PORTFOLIO">Source Code</a></p></td></tr>
 </table>
 
-Other experiments: [Buy or Wait](https://github.com/anujugale5889/buy-or-wait-financial-agent) · OhMyPoly · [Personal portfolio](https://github.com/anujugale5889/ANUJ-PORTFOLIO).
+### Academic &amp; Other Repositories
+
+- [Database Management System](https://github.com/anujugale5889/DATABASE-MANAGEMENT-SYSTEM-)
+- [Python Practicals](https://github.com/anujugale5889/Anuj-Python-Practicals-)
+
+<p align="center"><a href="https://github.com/anujugale5889?tab=repositories">Explore all repositories</a></p>
 
 ## Technical Skills
 
